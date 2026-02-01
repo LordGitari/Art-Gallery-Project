@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Features Demo</title>
+    <style>
+        body {
+            background: linear-gradient(45deg, purple, pink);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        
+        .magic-button {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);  /* Glass effect! */
+            border: 2px solid white;
+            border-radius: 50px;
+            padding: 20px 40px;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;  /* Smooth changes */
+            position: relative;
+        }
+        
+        .magic-button::before {
+            content: "✨ ";  /* Sparkle before text */
+        }
+        
+        .magic-button::after {
+            content: " ✨";  /* Sparkle after text */
+        }
+        
+        .magic-button:hover {
+            transform: scale(1.1) rotate(5deg);  /* Grow and tilt */
+            background: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        .magic-button:active {
+            transform: scale(0.95);  /* Shrink when pressed */
+        }
+        
+        /* Webkit prefix example */
+        .gradient-text {
+            background: linear-gradient(45deg, gold, orange);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="gradient-text">CSS Magic!</div>
+        <button class="magic-button">Click Me!</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 3: Flexbox Magic!</title>
+    <style>
+        body {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            margin: 0;
+        }
+        
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .title {
+            animation: fadeIn 1s ease-out;
+            text-align: center;
+            color: #333;
+        }
+        
+        /* YOUR MISSION: Complete the flexbox layouts below! */
+        .flex-container {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .flex-item {
+            background: linear-gradient(135deg, #ff6b6b, #feca57);
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .flex-item:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Challenge 1: Center everything */
+        .center-challenge {
+            justify-content: center;
+            align-items: center;
+            height: 150px;
+        }
+        
+        /* Challenge 2: Space items evenly */
+        .space-challenge {
+            justify-content: space-between;
+        }
+        
+        /* Challenge 3: Make items grow */
+        .grow-challenge .flex-item {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+            <h1>🚀 Day 3: Flexbox Adventure!</h1>
+            <p>Learn to create amazing layouts with CSS Flexbox</p>
+        </div>
+        
+        <h2>🎯 Challenge 1: Perfect Centering</h2>
+        <div class="flex-container center-challenge">
+            <div class="flex-item">I'm Centered! ✨</div>
+        </div>
+        
+        <h2>🎯 Challenge 2: Space Between Items</h2>
+        <div class="flex-container space-challenge">
+            <div class="flex-item">Left</div>
+            <div class="flex-item">Middle</div>
+            <div class="flex-item">Right</div>
+        </div>
+        
+        <h2>🎯 Challenge 3: Growing Items</h2>
+        <div class="flex-container grow-challenge">
+            <div class="flex-item">Flex 1</div>
+            <div class="flex-item">Flex 2</div>
+            <div class="flex-item">Flex 3</div>
+        </div>
+        
+        <div style="background: #e9ecef; padding: 20px; border-radius: 10px; margin-top: 30px;">
+            <h3>📚 Flexbox Cheat Sheet:</h3>
+            <ul>
+                <li><strong>display: flex;</strong> - Makes container flexible</li>
+                <li><strong>justify-content:</strong> - Horizontal alignment (center, space-between, space-around)</li>
+                <li><strong>align-items:</strong> - Vertical alignment (center, flex-start, flex-end)</li>
+                <li><strong>flex: 1;</strong> - Makes item grow to fill space</li>
+                <li><strong>gap:</strong> - Space between items</li>
+                <li><strong>flex-direction:</strong> - Row or column layout</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

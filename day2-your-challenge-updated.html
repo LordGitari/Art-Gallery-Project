@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your CSS Challenge!</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, pink, purple);
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        
+        .challenge-box {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px auto;
+            max-width: 500px;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .header {
+            animation: bounce 2s infinite;
+        }
+        
+        .my-button {
+            background-color: gold;
+            padding: 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .my-button:hover {
+            background-color: purple;
+            transform: scale(1.2);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="challenge-box">
+        <div class="header">
+            <h1>🎯 Your CSS Mission!</h1>
+        </div>
+        <p>Complete the CSS code above to make this button magical:</p>
+        <div class="my-button">Click me when I'm styled! 🚀</div>
+        
+        <h3>📚 Quick Reference:</h3>
+        <ul>
+            <li><strong>background:</strong> Sets background color</li>
+            <li><strong>padding:</strong> Adds space inside element</li>
+            <li><strong>border-radius:</strong> Makes corners round</li>
+            <li><strong>cursor: pointer:</strong> Shows hand cursor</li>
+            <li><strong>transition:</strong> Makes changes smooth</li>
+            <li><strong>:hover</strong> = When mouse touches element</li>
+        </ul>
+    </div>
+</body>
+</html>

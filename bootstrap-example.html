@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Learning Examples</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .demo-section {
+            margin: 40px 0;
+            padding: 30px;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+        }
+        .custom-card {
+            transition: transform 0.3s ease;
+        }
+        .custom-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">🚀 Bootstrap Demo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#grid">Grid</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#components">Components</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#forms">Forms</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center mb-5">🎯 Bootstrap Learning Examples</h1>
+
+        <!-- Grid System Demo -->
+        <div class="demo-section" id="grid">
+            <h2 class="text-primary mb-4">📐 Grid System</h2>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="bg-info text-white p-3 rounded text-center">Column 1</div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bg-success text-white p-3 rounded text-center">Column 2</div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bg-warning text-white p-3 rounded text-center">Column 3</div>
+                </div>
+            </div>
+            <div class="row g-3 mt-3">
+                <div class="col-md-6">
+                    <div class="bg-danger text-white p-3 rounded text-center">Half Width</div>
+                </div>
+                <div class="col-md-6">
+                    <div class="bg-secondary text-white p-3 rounded text-center">Half Width</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Components Demo -->
+        <div class="demo-section" id="components">
+            <h2 class="text-primary mb-4">🧩 Components</h2>
+            
+            <!-- Cards -->
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card custom-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">🎨 Card 1</h5>
+                            <p class="card-text">This is a Bootstrap card with hover effects.</p>
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card custom-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">⚡ Card 2</h5>
+                            <p class="card-text">Cards automatically adjust to content height.</p>
+                            <a href="#" class="btn btn-success">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card custom-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">🚀 Card 3</h5>
+                            <p class="card-text">Responsive design works on all devices perfectly.</p>
+                            <a href="#" class="btn btn-warning">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="mt-4">
+                <h4>🔘 Button Styles</h4>
+                <button class="btn btn-primary me-2">Primary</button>
+                <button class="btn btn-secondary me-2">Secondary</button>
+                <button class="btn btn-success me-2">Success</button>
+                <button class="btn btn-danger me-2">Danger</button>
+                <button class="btn btn-warning me-2">Warning</button>
+                <button class="btn btn-info me-2">Info</button>
+                <button class="btn btn-outline-dark">Outline</button>
+            </div>
+
+            <!-- Alerts -->
+            <div class="mt-4">
+                <div class="alert alert-success" role="alert">
+                    ✅ <strong>Success!</strong> This is a success alert.
+                </div>
+                <div class="alert alert-warning" role="alert">
+                    ⚠️ <strong>Warning!</strong> This is a warning alert.
+                </div>
+            </div>
+        </div>
+
+        <!-- Forms Demo -->
+        <div class="demo-section" id="forms">
+            <h2 class="text-primary mb-4">📝 Forms</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="3" placeholder="Your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <h4>📋 Form Features</h4>
+                    <ul class="list-group">
+                        <li class="list-group-item">✨ Automatic styling</li>
+                        <li class="list-group-item">📱 Mobile responsive</li>
+                        <li class="list-group-item">🎯 Built-in validation</li>
+                        <li class="list-group-item">🎨 Consistent design</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Classes Cheat Sheet -->
+        <div class="demo-section">
+            <h2 class="text-primary mb-4">📚 Bootstrap Cheat Sheet</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>🎨 Colors</h5>
+                    <ul>
+                        <li><code>text-primary</code> - Blue text</li>
+                        <li><code>bg-success</code> - Green background</li>
+                        <li><code>text-white</code> - White text</li>
+                        <li><code>bg-dark</code> - Dark background</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5>📐 Spacing</h5>
+                    <ul>
+                        <li><code>m-3</code> - Margin all sides</li>
+                        <li><code>p-4</code> - Padding all sides</li>
+                        <li><code>mt-5</code> - Margin top</li>
+                        <li><code>mb-2</code> - Margin bottom</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
